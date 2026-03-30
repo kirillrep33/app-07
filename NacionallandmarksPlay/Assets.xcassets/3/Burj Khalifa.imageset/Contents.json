@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "explore_the_burj_khalifa_the_world_s_tallest_building_7ea0a0ca6d 1.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
